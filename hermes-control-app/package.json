@@ -1,0 +1,14 @@
+{
+  "name": "hermes-control-app",
+  "version": "0.1.0",
+  "description": "Local control panel for Hermes Agent running inside WSL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Josh",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}

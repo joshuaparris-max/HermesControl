@@ -1,0 +1,14 @@
+﻿May 24 19:47:03 DESKTOP-RHHL0GI python[257]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:50:04 DESKTOP-RHHL0GI python[239]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:51:21 DESKTOP-RHHL0GI python[251]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:52:50 DESKTOP-RHHL0GI python[232]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:54:05 DESKTOP-RHHL0GI python[246]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:55:11 DESKTOP-RHHL0GI python[245]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:55:55 DESKTOP-RHHL0GI python[234]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:56:51 DESKTOP-RHHL0GI python[374]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:58:40 DESKTOP-RHHL0GI python[236]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 19:59:22 DESKTOP-RHHL0GI python[237]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 20:02:35 DESKTOP-RHHL0GI python[243]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 20:04:12 DESKTOP-RHHL0GI python[233]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 20:05:06 DESKTOP-RHHL0GI python[236]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 20:05:56 DESKTOP-RHHL0GI python[230]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled

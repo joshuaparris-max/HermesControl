@@ -1,0 +1,124 @@
+﻿
+ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+Γöé                 ≡ƒ⌐║ Hermes Doctor                        Γöé
+ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+
+Γùå Security Advisories
+  Γ£ô No active security advisories
+
+Γùå Python Environment
+  Γ£ô Python 3.11.15
+  Γ£ô Virtual environment active
+
+Γùå Required Packages
+  Γ£ô OpenAI SDK
+  Γ£ô Rich (terminal UI)
+  Γ£ô python-dotenv
+  Γ£ô PyYAML
+  Γ£ô HTTPX
+  Γ£ô Croniter (cron expressions) (optional)
+  ΓÜá python-telegram-bot (optional, not installed)
+  Γ£ô discord.py (optional)
+
+Γùå Configuration Files
+  Γ£ô ~/.hermes/.env file exists
+  Γ£ô API key or custom endpoint configured
+  Γ£ô ~/.hermes/config.yaml exists
+  Γ£ô Config version up to date (v23)
+
+Γùå xAI Model Retirement (May 15, 2026)
+  Γ£ô No retired xAI models in config
+
+Γùå Auth Providers
+  Γ£ô Nous Portal auth (logged in)
+  ΓÜá OpenAI Codex auth (not logged in)
+    ΓåÆ No Codex credentials stored. Run `hermes auth` to authenticate.
+    ΓåÆ codex CLI not installed (optional ΓÇö only required to import tokens from an existing Codex CLI login)
+  ΓÜá Google Gemini OAuth (not logged in)
+  ΓÜá MiniMax OAuth (not logged in)
+  ΓÜá xAI OAuth (not logged in)
+    ΓåÆ No xAI OAuth credentials stored. Select xAI Grok OAuth (SuperGrok Subscription) in `hermes model`.
+
+Γùå Directory Structure
+  Γ£ô ~/.hermes directory exists
+  Γ£ô ~/.hermes/cron/ exists
+  Γ£ô ~/.hermes/sessions/ exists
+  Γ£ô ~/.hermes/logs/ exists
+  Γ£ô ~/.hermes/skills/ exists
+  Γ£ô ~/.hermes/memories/ exists
+  Γ£ô ~/.hermes/SOUL.md exists (persona configured)
+  Γ£ô ~/.hermes/memories/ directory exists
+    ΓåÆ MEMORY.md not created yet (will be created when the agent first writes a memory)
+    ΓåÆ USER.md not created yet (will be created when the agent first writes a memory)
+  Γ£ô ~/.hermes/state.db exists (1 sessions)
+
+Γùå Gateway Service
+  Γ£ô Systemd linger enabled (gateway service survives logout)
+
+Γùå Command Installation
+  Γ£ô Venv entry point exists (venv/bin/hermes)
+  Γ£ô ~/.local/bin/hermes exists (non-symlink)
+
+Γùå External Tools
+  Γ£ô git
+  ΓÜá ripgrep (rg) not found (file search uses grep fallback)
+    ΓåÆ Install for faster search: sudo apt install ripgrep
+  ΓÜá docker not found (optional)
+  Γ£ô Node.js
+  Γ£ô agent-browser (Node.js) (browser automation)
+  Γ£ô Playwright Chromium (browser engine)
+  Γ£ô Browser tools (agent-browser) deps (no known vulnerabilities)
+  Γ£ô WhatsApp bridge deps (2 moderate vulnerabilities)
+
+Γùå API Connectivity
+  Running 27 connectivity checks in parallelΓÇª
+                                                                      
+  ΓÜá OpenRouter API (not configured)
+
+Γùå Tool Availability
+  Γ£ô browser
+  Γ£ô clarify
+  Γ£ô code_execution
+  Γ£ô cronjob
+  Γ£ô terminal
+  Γ£ô delegation
+  Γ£ô discord
+  Γ£ô discord_admin
+  Γ£ô file
+  Γ£ô memory
+  Γ£ô messaging
+  Γ£ô session_search
+  Γ£ô skills
+  Γ£ô todo
+  Γ£ô tts
+  Γ£ô vision
+  Γ£ô video
+  Γ£ô kanban (runtime-gated; loaded only for dispatcher-spawned workers)
+  ΓÜá browser-cdp (system dependency not met)
+  ΓÜá computer_use (system dependency not met)
+  ΓÜá feishu_doc (system dependency not met)
+  ΓÜá feishu_drive (system dependency not met)
+  ΓÜá homeassistant (system dependency not met)
+  ΓÜá image_gen (system dependency not met)
+  ΓÜá moa (missing OPENROUTER_API_KEY)
+  ΓÜá video_gen (system dependency not met)
+  ΓÜá web (missing EXA_API_KEY, PARALLEL_API_KEY, TAVILY_API_KEY, FIRECRAWL_API_KEY, FIRECRAWL_API_URL, FIRECRAWL_GATEWAY_URL, TOOL_GATEWAY_DOMAIN, TOOL_GATEWAY_SCHEME, TOOL_GATEWAY_USER_TOKEN)
+  ΓÜá x_search (missing XAI_API_KEY)
+  ΓÜá hermes-yuanbao (system dependency not met)
+  ΓÜá spotify (system dependency not met)
+
+Γùå Skills Hub
+  ΓÜá Skills Hub directory not initialized (run: hermes skills list)
+  ΓÜá No GITHUB_TOKEN (60 req/hr rate limit ΓÇö set in ~/.hermes/.env for better rates)
+
+Γùå Memory Provider
+  Γ£ô Built-in memory active (no external provider configured ΓÇö this is fine)
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Found 1 issue(s) to address:
+
+  1. Run 'hermes setup' to configure missing API keys for full tool access
+
+  Tip: run 'hermes doctor --fix' to auto-fix what's possible.
+
+

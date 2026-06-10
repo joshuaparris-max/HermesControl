@@ -1,0 +1,13 @@
+{
+  "name": "hermes-status-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Localhost-only Hermes status dashboard for Windows + WSL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

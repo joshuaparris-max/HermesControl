@@ -1,0 +1,10 @@
+﻿12:  gateway_timeout: 1800
+17:  gateway_timeout_warning: 900
+19:  gateway_notify_interval: 180
+20:  gateway_auto_continue_freshness: 3600
+265:  platforms: {}
+377:discord:
+433:  dispatch_in_gateway: true
+503:  discord:
+504:  - hermes-discord
+

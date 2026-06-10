@@ -1,0 +1,52 @@
+﻿--- ~/.hermes/logs/agent.log [since=1h] (last 50) ---
+2026-05-24 19:47:00,537 INFO gateway.run: Starting Hermes Gateway...
+2026-05-24 19:47:00,538 INFO gateway.run: Session storage: /home/joshu/.hermes/sessions
+2026-05-24 19:47:02,133 INFO gateway.run: Agent budget: max_iterations=90 (agent.max_turns from config.yaml, or HERMES_MAX_ITERATIONS from .env, or default 90)
+2026-05-24 19:47:02,135 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-05-24 19:47:02,179 INFO gateway.run: Previous gateway exited cleanly ΓÇö skipping session suspension
+2026-05-24 19:47:02,181 INFO gateway.run: Connecting to discord...
+2026-05-24 19:47:03,846 WARNING hermes_plugins.discord_platform.adapter: Opus codec not found ΓÇö voice channel playback disabled
+2026-05-24 19:47:04,265 INFO hermes_plugins.discord_platform.adapter: [Discord] Registered /skill command with 84 skill(s) via autocomplete
+2026-05-24 19:47:04,266 INFO discord.client: logging in using static token
+2026-05-24 19:47:05,798 INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 306088fdff31cfca483fc447171ad5a7).
+2026-05-24 19:47:07,803 INFO hermes_plugins.discord_platform.adapter: [Discord] Connected as Heremessss#5877
+2026-05-24 19:47:07,816 INFO hermes_plugins.discord_platform.adapter: [Discord] Skipping Discord slash command sync: same slash-command fingerprint already synced
+2026-05-24 19:47:07,829 INFO gateway.run: Γ£ô discord connected
+2026-05-24 19:47:09,462 INFO gateway.run: Connecting to whatsapp...
+2026-05-24 19:47:09,816 INFO gateway.platforms.whatsapp: [Whatsapp] Bridge found at /home/joshu/.hermes/hermes-agent/scripts/whatsapp-bridge/bridge.js
+2026-05-24 19:47:15,368 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 19:47:16,969 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 19:47:29,587 WARNING gateway.run: Γ£ù whatsapp failed to connect
+2026-05-24 19:47:30,817 INFO gateway.run: Gateway running with 1 platform(s)
+2026-05-24 19:47:30,835 INFO gateway.run: Channel directory built: 8 target(s)
+2026-05-24 19:47:31,838 INFO gateway.run: Starting reconnection watcher for 1 failed platform(s): whatsapp
+2026-05-24 19:47:31,839 INFO gateway.run: Press Ctrl+C to stop
+2026-05-24 19:47:35,021 INFO gateway.run: Cron ticker started (interval=60s)
+2026-05-24 19:47:36,489 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-05-24 19:47:36,500 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-05-24 19:47:36,501 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-05-24 19:47:36,520 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-05-24 19:47:36,521 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-05-24 19:47:36,522 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-05-24 19:47:36,524 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-05-24 19:47:36,528 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-05-24 19:47:36,538 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-05-24 19:47:36,542 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-05-24 19:47:36,544 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-05-24 19:47:36,554 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-05-24 19:47:36,555 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-05-24 19:47:36,556 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-05-24 19:47:36,557 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-05-24 19:47:36,558 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-05-24 19:47:36,571 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-05-24 19:47:36,855 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-05-24 19:47:36,927 INFO hermes_cli.plugins: Plugin discovery complete: 29 found, 25 enabled
+2026-05-24 19:47:38,104 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 19:47:39,009 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 19:47:39,228 INFO agent.auxiliary_client: Vision auto-detect: using main provider nous (google/gemini-3-flash-preview)
+2026-05-24 19:47:39,357 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 19:47:39,429 INFO agent.auxiliary_client: Vision auto-detect: using main provider nous (google/gemini-3-flash-preview)
+2026-05-24 19:48:01,926 INFO gateway.run: Reconnecting whatsapp (attempt 2)...
+2026-05-24 19:48:03,053 INFO gateway.platforms.whatsapp: [Whatsapp] Bridge found at /home/joshu/.hermes/hermes-agent/scripts/whatsapp-bridge/bridge.js
+2026-05-24 19:48:26,928 INFO gateway.run: Γ£ô whatsapp reconnected successfully
+

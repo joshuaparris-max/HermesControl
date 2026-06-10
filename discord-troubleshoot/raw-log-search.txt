@@ -1,0 +1,5 @@
+﻿wsl.exe : min: -c: line 2: syntax error: unexpected end of file
+    + CategoryInfo          : NotSpecified: (min: -c: line 2...ted end of file:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

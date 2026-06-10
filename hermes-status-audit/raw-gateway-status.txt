@@ -1,0 +1,20 @@
+﻿ΓùÅ hermes-gateway.service - Hermes Agent Gateway - Messaging Platform Integration
+     Loaded: loaded (/home/joshu/.config/systemd/user/hermes-gateway.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-05-24 19:46:34 AEST; 1min 53s ago
+   Main PID: 257 (python)
+      Tasks: 18 (limit: 2273)
+     Memory: 359.4M (peak: 359.4M)
+        CPU: 29.333s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/hermes-gateway.service
+             Γö£ΓöÇ257 /home/joshu/.hermes/hermes-agent/venv/bin/python -m hermes_cli.main gateway run --replace
+             ΓööΓöÇ620 node /home/joshu/.hermes/hermes-agent/scripts/whatsapp-bridge/bridge.js --port 3000 --session /home/joshu/.hermes/whatsapp/session --mode self-chat
+
+May 24 19:46:34 DESKTOP-RHHL0GI systemd[223]: Started hermes-gateway.service - Hermes Agent Gateway - Messaging Platform Integration.
+May 24 19:47:03 DESKTOP-RHHL0GI python[257]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found ΓÇö voice channel playback disabled
+May 24 19:47:29 DESKTOP-RHHL0GI python[257]: WARNING gateway.run: Γ£ù whatsapp failed to connect
+ΓÜá Installed gateway service definition is outdated
+  Run: hermes gateway restart  # auto-refreshes the unit
+
+Γ£ô User gateway service is running
+Γ£ô Systemd linger is enabled (service survives logout)
+

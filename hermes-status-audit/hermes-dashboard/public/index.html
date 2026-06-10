@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hermes Status</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Hermes Status</h1>
+        <p id="subtitle">Local Windows + WSL dashboard</p>
+      </div>
+      <button id="refreshBtn">Refresh</button>
+    </header>
+
+    <nav>
+      <button class="tab active" data-tab="overview">Overview</button>
+      <button class="tab" data-tab="logs">Logs</button>
+      <button class="tab" data-tab="controls">Controls</button>
+    </nav>
+
+    <main>
+      <section id="overview" class="panel active">
+        <div id="cards" class="cards"></div>
+        <section class="discord">
+          <h2>Discord Verification</h2>
+          <p id="discordState">Checking...</p>
+          <div class="verify-steps">
+            <div>1. Open WSL and run <code>hermes logs -f</code></div>
+            <div>2. Send a test message to the Discord bot</div>
+            <div>3. Press Check recent Discord logs</div>
+          </div>
+          <button id="discordCheckBtn">Check recent Discord logs</button>
+          <label class="confirm-row">
+            <input type="checkbox" id="visibleReplyCheck">
+            Visible reply confirmed by user
+          </label>
+          <div id="discordStatusGrid" class="mini-grid"></div>
+          <pre id="discordLogs"></pre>
+        </section>
+      </section>
+
+      <section id="logs" class="panel">
+        <div class="toolbar">
+          <span id="logsTime">Not refreshed yet</span>
+          <button id="logsBtn">Refresh logs</button>
+        </div>
+        <pre id="logsOutput"></pre>
+      </section>
+
+      <section id="controls" class="panel">
+        <div class="actions">
+          <button id="doctorBtn">Run Hermes doctor</button>
+          <button id="oneshotBtn">Run local one-shot test</button>
+          <button id="mathBtn">Run 2 plus 2 test</button>
+          <button id="gatewayStartBtn">Start gateway foreground test</button>
+          <button id="gatewayStopBtn">Stop gateway test</button>
+          <button id="reportBtn">Open audit report</button>
+          <button id="stopDashboardBtn" class="danger">Stop dashboard</button>
+        </div>
+        <pre id="commandOutput"></pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

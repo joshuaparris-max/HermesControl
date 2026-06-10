@@ -1,0 +1,52 @@
+﻿--- ~/.hermes/logs/agent.log [since=30m] (last 50) ---
+2026-05-24 20:06:09,131 INFO run_agent: Loaded environment variables from /home/joshu/.hermes/.env
+2026-05-24 20:06:14,639 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=asyncio_0:131733433530048 provider=nous base_url=https://inference-api.nousresearch.com/v1 model=stepfun/step-3.5-flash
+2026-05-24 20:06:14,695 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:06:14,748 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:06:14,936 INFO gateway.run: Γ£ô whatsapp connected
+2026-05-24 20:06:14,943 INFO gateway.run: Gateway running with 2 platform(s)
+2026-05-24 20:06:14,962 INFO gateway.run: Channel directory built: 9 target(s)
+2026-05-24 20:06:15,971 INFO gateway.run: Press Ctrl+C to stop
+2026-05-24 20:06:16,005 INFO gateway.run: Cron ticker started (interval=60s)
+2026-05-24 20:06:16,417 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:06:16,467 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:06:16,606 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:06:16,785 INFO agent.auxiliary_client: Vision auto-detect: using main provider nous (google/gemini-3-flash-preview)
+2026-05-24 20:06:19,510 INFO [20260524_200608_72168101] agent.conversation_loop: conversation turn: session=20260524_200608_72168101 model=stepfun/step-3.5-flash provider=nous platform=discord history=0 msg='[joshualparris] Hello'
+2026-05-24 20:06:19,648 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-1 (_call):131733317998272 provider=nous base_url=https://inference-api.nousresearch.com/v1 model=stepfun/step-3.5-flash
+2026-05-24 20:06:20,986 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-05-24 20:06:23,702 INFO run_agent: OpenAI client closed (stream_request_complete, shared=False, tcp_force_closed=1) thread=Thread-1 (_call):131733317998272 provider=nous base_url=https://inference-api.nousresearch.com/v1 model=stepfun/step-3.5-flash
+2026-05-24 20:06:23,703 INFO [20260524_200608_72168101] agent.conversation_loop: API call #1: model=stepfun/step-3.5-flash provider=nous in=16619 out=73 total=16692 latency=4.1s cache=2816/16619 (17%)
+2026-05-24 20:06:23,756 INFO [20260524_200608_72168101] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=stepfun/step-3.5-flash api_calls=1/90 budget=1/90 tool_turns=0 last_msg_role=assistant response_len=57 session=20260524_200608_72168101
+2026-05-24 20:06:23,772 INFO gateway.run: response ready: platform=discord chat=1508048434735874068 time=15.5s api_calls=1 response=57 chars
+2026-05-24 20:06:23,826 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:06:23,857 INFO gateway.platforms.base: [Discord] Sending response (57 chars) to 1508048434735874068
+2026-05-24 20:06:23,870 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider nous (stepfun/step-3.5-flash)
+2026-05-24 20:06:23,871 INFO agent.auxiliary_client: Auxiliary title_generation: using auto (stepfun/step-3.5-flash) at https://inference-api.nousresearch.com/v1/
+2026-05-24 20:09:45,496 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:09:45,532 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:09:52,451 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:09:53,064 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:10:03,334 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-05-24 20:10:03,335 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-05-24 20:10:03,336 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-05-24 20:10:03,340 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-05-24 20:10:03,342 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-05-24 20:10:03,343 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-05-24 20:10:03,351 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-05-24 20:10:03,357 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-05-24 20:10:03,358 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-05-24 20:10:03,360 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-05-24 20:10:03,362 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-05-24 20:10:03,363 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-05-24 20:10:03,364 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-05-24 20:10:03,365 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-05-24 20:10:03,367 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-05-24 20:10:03,368 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-05-24 20:10:03,371 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-05-24 20:10:03,574 INFO hermes_cli.plugins: Plugin discovery complete: 29 found, 25 enabled
+2026-05-24 20:10:03,845 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:10:03,968 INFO agent.auxiliary_client: Vision auto-detect: using main provider nous (google/gemini-3-flash-preview)
+2026-05-24 20:10:03,992 INFO hermes_cli.auth: [REDACTED] inference auth: [REDACTED] NAS invoke JWT
+2026-05-24 20:10:04,029 INFO agent.auxiliary_client: Vision auto-detect: using main provider nous (google/gemini-3-flash-preview)
+

@@ -1,0 +1,7 @@
+﻿    257     223 python          /home/joshu/.hermes/hermes-agent/venv/bin/python -m hermes_cli.main gateway run --replace
+    620     257 node            node /home/joshu/.hermes/hermes-agent/scripts/whatsapp-bridge/bridge.js --port 3000 --session /home/joshu/.hermes/whatsapp/session --mode self-chat
+wsl.exe : your 131072x1 screen size is bogus. expect trouble
+    + CategoryInfo          : NotSpecified: (your 131072x1 s... expect trouble:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

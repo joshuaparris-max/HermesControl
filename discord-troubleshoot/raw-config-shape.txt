@@ -1,0 +1,33 @@
+﻿12:  gateway_timeout: 1800
+17:  gateway_timeout_warning: 900
+19:  gateway_notify_interval: 180
+20:  gateway_auto_continue_freshness: 3600
+265:  platforms: {}
+373:  require_mention: true
+374:  free_response_channels: ''
+375:  allowed_channels: ''
+376:  channel_prompts: {}
+377:discord:
+378:  require_mention: true
+379:  free_response_channels: ''
+380:  allowed_channels: ''
+381:  auto_thread: true
+382:  thread_require_mention: false
+386:  channel_prompts: {}
+387:  dm_role_auth_guild: ''
+391:whatsapp: {}
+394:  channel_prompts: {}
+395:  allowed_chats: ''
+397:  require_mention: true
+398:  free_response_channels: ''
+399:  allowed_channels: ''
+400:  channel_prompts: {}
+402:  require_mention: true
+404:  allowed_rooms: ''
+408:  cron_mode: deny
+410:  destructive_slash_confirm: true
+433:  dispatch_in_gateway: true
+503:  discord:
+504:  - hermes-discord
+505:  whatsapp:
+506:  - hermes-whatsapp

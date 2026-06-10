@@ -1,0 +1,3 @@
+﻿/home/joshu/.local/bin/node
+/usr/bin/python3
+

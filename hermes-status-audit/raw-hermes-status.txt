@@ -1,0 +1,99 @@
+﻿
+ΓöîΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÉ
+Γöé                 ΓÜò Hermes Agent Status                  Γöé
+ΓööΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÿ
+
+Γùå Environment
+  Project:      /home/joshu/.hermes/hermes-agent
+  Python:       3.11.15
+  .env file:    Γ£ô exists
+  Model:        stepfun/step-3.5-flash
+  Provider:     Nous Portal
+
+Γùå API Keys
+  OpenRouter    Γ£ù (not set)
+  OpenAI        Γ£ù (not set)
+  Google / Gemini  Γ£ù (not set)
+  DeepSeek      Γ£ù (not set)
+  xAI / Grok    Γ£ù (not set)
+  NVIDIA NIM    Γ£ù (not set)
+  Z.AI / GLM    Γ£ù (not set)
+  Kimi          Γ£ù (not set)
+  StepFun Step Plan  Γ£ù (not set)
+  MiniMax       Γ£ù (not set)
+  MiniMax-CN    Γ£ù (not set)
+  Firecrawl     Γ£ù (not set)
+  Tavily        Γ£ù (not set)
+  Browser Use   Γ£ù (not set)
+  Browserbase   Γ£ù (not set)
+  FAL           Γ£ù (not set)
+  ElevenLabs    Γ£ù (not set)
+  GitHub        Γ£ù (not set)
+  Anthropic     Γ£ù (not set)
+
+Γùå Auth Providers
+  Nous Portal   Γ£ô logged in
+    Portal URL: https://portal.nousresearch.com
+    Access exp: 2026-05-24 20:01:57 AEST
+    Key exp:    2026-05-24 20:01:57 AEST
+    Refresh:    yes
+  OpenAI Codex  Γ£ù not logged in (run: hermes model)
+    Auth file:  /home/joshu/.hermes/auth.json
+    Error:      No Codex credentials stored. Run `hermes auth` to authenticate.
+  Qwen OAuth    Γ£ù not logged in (run: qwen auth qwen-oauth)
+    Auth file:  /home/joshu/.qwen/oauth_creds.json
+    Error:      Qwen CLI credentials not found. Run 'qwen auth qwen-oauth' first.
+  MiniMax OAuth  Γ£ù not logged in (run: hermes auth add minimax-oauth)
+  xAI OAuth     Γ£ù not logged in (run: hermes auth add xai-oauth)
+    Auth file:  /home/joshu/.hermes/auth.json
+    Error:      No xAI OAuth credentials stored. Select xAI Grok OAuth (SuperGrok Subscription) in `hermes model`.
+
+Γùå Nous Tool Gateway
+  Your free-tier Nous account does not include Tool Gateway access.
+  Upgrade your subscription to unlock managed web, image, TTS, and browser tools.
+  Upgrade: https://portal.nousresearch.com
+
+Γùå API-Key Providers
+  Z.AI / GLM       Γ£ù not configured (run: hermes model)
+  Kimi / Moonshot  Γ£ù not configured (run: hermes model)
+  StepFun Step Plan Γ£ù not configured (run: hermes model)
+  MiniMax          Γ£ù not configured (run: hermes model)
+  MiniMax (China)  Γ£ù not configured (run: hermes model)
+
+Γùå Terminal Backend
+  Backend:      local
+  Sudo:         Γ£ù disabled
+
+Γùå Messaging Platforms
+  Telegram      Γ£ù not configured
+  Discord       Γ£ô configured (home: 1473224537977126925)
+  WhatsApp      Γ£ô configured
+  Signal        Γ£ù not configured
+  Slack         Γ£ù not configured
+  Email         Γ£ô configured
+  SMS           Γ£ù not configured
+  DingTalk      Γ£ù not configured
+  Feishu        Γ£ù not configured
+  WeCom         Γ£ù not configured
+  WeCom Callback  Γ£ù not configured
+  Weixin        Γ£ù not configured
+  BlueBubbles   Γ£ù not configured
+  QQBot         Γ£ù not configured
+  Yuanbao       Γ£ù not configured
+
+Γùå Gateway Service
+  Status:       Γ£ô running
+  Manager:      systemd (user)
+  PID(s):       257, 462
+
+Γùå Scheduled Jobs
+  Jobs:         0
+
+Γùå Sessions
+  Active:       0
+
+ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Run 'hermes doctor' for detailed diagnostics
+  Run 'hermes setup' to configure
+
+

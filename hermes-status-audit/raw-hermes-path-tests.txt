@@ -1,0 +1,5 @@
+﻿config.yaml=yes
+env=yes
+hermes-agent-dir=yes
+auth.json=yes
+

@@ -1,0 +1,7 @@
+﻿2026-05-24 20:06:19,510 INFO [20260524_200608_72168101] agent.conversation_loop: conversation turn: session=20260524_200608_72168101 model=stepfun/step-3.5-flash provider=nous platform=discord history=0 msg='[joshualparris] Hello'
+2026-05-24 20:06:19,648 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-1 (_call):131733317998272 provider=nous base_url=https://inference-api.nousresearch.com/v1 model=stepfun/step-3.5-flash
+2026-05-24 20:06:23,702 INFO run_agent: OpenAI client closed (stream_request_complete, shared=False, tcp_force_closed=1) thread=Thread-1 (_call):131733317998272 provider=nous base_url=https://inference-api.nousresearch.com/v1 model=stepfun/step-3.5-flash
+2026-05-24 20:06:23,756 INFO [20260524_200608_72168101] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=stepfun/step-3.5-flash api_calls=1/90 budget=1/90 tool_turns=0 last_msg_role=assistant response_len=57 session=20260524_200608_72168101
+2026-05-24 20:06:23,772 INFO gateway.run: response ready: platform=discord chat=1508048434735874068 time=15.5s api_calls=1 response=57 chars
+2026-05-24 20:06:23,857 INFO gateway.platforms.base: [Discord] Sending response (57 chars) to 1508048434735874068
+2026-05-24 20:10:55,292 INFO gateway.memory_monitor: [MEMORY] rss=152MB gc=(601, 10, 0) threads=7 uptime=300s

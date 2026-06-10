@@ -1,0 +1,4 @@
+﻿total 8
+drwx------  2 joshu joshu 4096 May 24 17:24 .
+drwx------ 19 joshu joshu 4096 May 24 19:48 ..
+

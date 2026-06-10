@@ -1,0 +1,10 @@
+﻿total 68
+drwx------  3 joshu joshu  4096 May 24 17:54 .
+drwx------ 19 joshu joshu  4096 May 24 19:48 ..
+-rw-r--r--  1 joshu joshu 26983 May 24 19:48 agent.log
+drwx------  2 joshu joshu  4096 May 24 17:25 curator
+-rw-r--r--  1 joshu joshu  2707 May 24 19:47 errors.log
+-rw-rw-r--  1 joshu joshu  1028 May 24 19:46 gateway-exit-diag.log
+-rw-r--r--  1 joshu joshu  5889 May 24 17:54 gateway-shutdown-diag.log
+-rw-rw-r--  1 joshu joshu  7857 May 24 19:48 gateway.log
+

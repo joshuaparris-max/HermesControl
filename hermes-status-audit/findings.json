@@ -1,0 +1,95 @@
+﻿{
+    "generatedAt":  "2026-05-24T19:49:00.8838590+10:00",
+    "windows":  {
+                    "cFreeGB":  140.1,
+                    "cUsedGB":  92.16,
+                    "version":  {
+                                    "Caption":  "Microsoft Windows 10 Pro Education",
+                                    "Version":  "10.0.19045",
+                                    "BuildNumber":  "19045",
+                                    "OSArchitecture":  "64-bit"
+                                },
+                    "wslInstalled":  true,
+                    "folders":  [
+                                    {
+                                        "path":  "C:\\HermesControl",
+                                        "exists":  true
+                                    },
+                                    {
+                                        "path":  "C:\\PerformanceTuneup",
+                                        "exists":  true
+                                    },
+                                    {
+                                        "path":  "C:\\DiskCleanupAudit",
+                                        "exists":  true
+                                    }
+                                ],
+                    "performanceTuneupHermesMentions":  [
+                                                            "C:\\PerformanceTuneup\\aggressive-cleanup-log-20260524-144916.txt:44: Running existing cleanup script: C:\\HermesControl\\safe-cleanup-plan.ps1",
+                                                            "C:\\PerformanceTuneup\\aggressive-cleanup-log-20260524-144916.txt:45: Hermes safe cleanup plan",
+                                                            "C:\\PerformanceTuneup\\aggressive-cleanup-log-20260524-144916.txt:104: Cleanup command finished. Review free disk space before installing Hermes.",
+                                                            "C:\\PerformanceTuneup\\aggressive-cleanup-log-20260524-144916.txt:742: \u003e\u003e     \"C:\\HermesControl\\safe-cleanup-plan.ps1\",",
+                                                            "C:\\PerformanceTuneup\\aggressive-cleanup-log-20260524-144916.txt:998: Running existing cleanup script: C:\\HermesControl\\safe-cleanup-plan.ps1",
+                                                            "C:\\PerformanceTuneup\\aggressive-cleanup-log-20260524-144916.txt:999: Hermes safe cleanup plan",
+                                                            "C:\\PerformanceTuneup\\aggressive-cleanup-log-20260524-144916.txt:1058: Cleanup command finished. Review free disk space before installing Hermes.",
+                                                            "C:\\PerformanceTuneup\\max-speed-log-20260524-145822.txt:722: Adding Defender exclusion: C:\\HermesControl"
+                                                        ],
+                    "vscodeInstalled":  true,
+                    "vscodePath":  "C:\\Users\\joshu_w0zb8cp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code.cmd",
+                    "nodeInstalled":  true,
+                    "nodePath":  "C:\\Program Files\\nodejs\\node.exe",
+                    "gitInstalled":  true,
+                    "gitPath":  "C:\\Program Files\\Git\\cmd\\git.exe",
+                    "hermesRelatedProcesses":  {
+
+                                               }
+                },
+    "wsl":  {
+                "installed":  true,
+                "distroStatus":  "\u0000 \u0000N\u0000A\u0000M\u0000E\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000S\u0000T\u0000A\u0000T\u0000E\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000V\u0000E\u0000R\u0000S\u0000I\u0000O\u0000N\u0000\r\n\u0000\r\n\u0000*\u0000 \u0000U\u0000b\u0000u\u0000n\u0000t\u0000u\u0000 \u0000 \u0000 \u0000 \u0000S\u0000t\u0000o\u0000p\u0000p\u0000e\u0000d\u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u0000 \u00002\u0000\r\n\u0000\r\n\u0000",
+                "distroRunning":  false,
+                "whoami":  "joshu",
+                "pwd":  "/mnt/c/Users/joshu_w0zb8cp/OneDrive - Dubbo Christian School/Documents",
+                "home":  "/home/joshu",
+                "rgInstalled":  false,
+                "nodeInstalled":  true,
+                "python3Installed":  true,
+                "systemdEnabled":  true
+            },
+    "hermes":  {
+                   "installed":  true,
+                   "installPath":  "/home/joshu/.local/bin/hermes",
+                   "expectedHomeExists":  true,
+                   "configExists":  true,
+                   "envExists":  true,
+                   "authJsonExists":  true,
+                   "agentDirExists":  true,
+                   "cliWorks":  true,
+                   "statusWorks":  true,
+                   "doctorWorks":  true,
+                   "oneShotWorks":  true,
+                   "providerConfigured":  true,
+                   "gatewayConfigured":  true,
+                   "gatewayRunning":  true,
+                   "gatewayInstallAvailable":  true,
+                   "discordConfigured":  true,
+                   "discordResponding":  "unknown",
+                   "lastError":  "",
+                   "oneShotResponds":  true,
+                   "oneShotState":  {
+                                        "exact":  true,
+                                        "responds":  true,
+                                        "label":  "Pass",
+                                        "summary":  "Hermes returned HERMES_OK using the improved local test."
+                                    }
+               },
+    "risks":  [
+                  "Discord responding is not proven until recent logs show message receive/send activity or Josh confirms the bot replied."
+              ],
+    "nextSteps":  [
+                      "In WSL, run: hermes logs -f",
+                      "In Discord, send the Hermes bot a test message such as hello or @HermesBot hello",
+                      "In the dashboard, press Check recent Discord logs",
+                      "After Discord reply is proven, install a persistent gateway service or Windows scheduled task."
+                  ]
+}

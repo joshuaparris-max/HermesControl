@@ -1,0 +1,6 @@
+﻿total 12
+drwx------  3 joshu joshu 4096 May 24 17:43 .
+drwx------ 19 joshu joshu 4096 May 24 19:48 ..
+-rw-rw-r--  1 joshu joshu    0 May 24 19:47 .tick.lock
+drwx------  2 joshu joshu 4096 May 24 17:43 output
+

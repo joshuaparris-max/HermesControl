@@ -1,0 +1,5 @@
+﻿wsl.exe : Failed to parse timestamp: 30
+    + CategoryInfo          : NotSpecified: (Failed to parse timestamp: 30:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

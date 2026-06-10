@@ -1,0 +1,4 @@
+﻿May 24 20:02:35 DESKTOP-RHHL0GI python[243]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 20:04:12 DESKTOP-RHHL0GI python[233]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 20:05:06 DESKTOP-RHHL0GI python[236]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+May 24 20:05:56 DESKTOP-RHHL0GI python[230]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled

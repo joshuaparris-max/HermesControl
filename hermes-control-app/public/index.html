@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hermes Control App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">Hermes Control App</div>
+      <nav>
+        <button data-view="dashboard" class="active">Dashboard</button>
+        <button data-view="logs">Logs</button>
+        <button data-view="setup">Setup Guide</button>
+        <button data-view="discord">Discord Diagnostics</button>
+        <button data-view="safety">Safety</button>
+        <button data-view="startup">Startup</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="dashboard" class="page active">
+        <div class="panel horizontal">
+          <div class="card status-card" id="card-wsl">WSL: ...</div>
+          <div class="card status-card" id="card-hermes">Hermes CLI: ...</div>
+          <div class="card status-card" id="card-local-test">Local test: ...</div>
+        </div>
+        <div class="panel horizontal">
+          <div class="card status-card" id="card-gateway-service">Gateway service: ...</div>
+          <div class="card status-card" id="card-gateway-running">Gateway running: ...</div>
+          <div class="card status-card" id="card-discord">Discord: ...</div>
+        </div>
+        <div class="card summary-card">
+          <h2>Next best action</h2>
+          <p id="next-action">Loading status...</p>
+        </div>
+        <div class="panel actions">
+          <button id="refresh-status">Refresh</button>
+          <button id="run-local-test">Run local test</button>
+          <button id="run-doctor">Run doctor</button>
+          <button id="start-gateway">Start gateway</button>
+          <button id="stop-gateway">Stop gateway</button>
+          <button id="restart-gateway">Restart gateway</button>
+          <button id="show-setup-instructions">Discord setup instructions</button>
+          <button id="prepare-startup-task">Prepare startup draft</button>
+        </div>
+      </section>
+
+      <section id="logs" class="page">
+        <div class="panel logs-panel">
+          <div class="toolbar">
+            <button id="refresh-logs">Refresh logs</button>
+            <label><input type="checkbox" id="auto-refresh-logs" /> Auto-refresh</label>
+          </div>
+          <pre id="log-output">Loading logs...</pre>
+        </div>
+      </section>
+
+      <section id="setup" class="page">
+        <div class="card">
+          <h2>Setup guide</h2>
+          <ul id="setup-milestones"></ul>
+          <div class="callout">
+            <h3>Manual WSL command</h3>
+            <code>hermes setup gateway</code>
+            <p>Run this inside WSL, choose Discord, and complete the bot token setup in the Hermes wizard.</p>
+          </div>
+          <div class="callout">
+            <h3>After setup</h3>
+            <code>systemctl --user restart hermes-gateway.service</code>
+            <code>hermes logs -f</code>
+            <p>Then test the bot in Discord.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="safety" class="page">
+        <div class="card">
+          <h2>Safety</h2>
+          <ul>
+            <li>No arbitrary command execution from the web UI.</li>
+            <li>No API keys, tokens, or auth files are exposed.</li>
+            <li>Only allowlisted WSL commands are executed.</li>
+            <li>The app listens on <strong>localhost only</strong>.</li>
+            <li>Startup auto-start is prepared as a draft only.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="discord" class="page">
+        <div class="panel horizontal">
+          <div class="card status-card" id="card-discord-connected">Connected: ...</div>
+          <div class="card status-card" id="card-discord-inbound">Inbound message: ...</div>
+        </div>
+        <div class="panel horizontal">
+          <div class="card status-card" id="card-discord-response">Response generated: ...</div>
+          <div class="card status-card" id="card-discord-send">Send attempted: ...</div>
+        </div>
+        <div class="panel horizontal">
+          <div class="card status-card" id="card-discord-error">Send error: ...</div>
+          <div class="card status-card" id="card-discord-location">Likely reply: ...</div>
+        </div>
+        <div class="panel horizontal">
+          <div class="card status-card" id="card-discord-location-id">Recent Discord ID: ...</div>
+          <div class="card status-card" id="card-discord-thread-used">Thread used: ...</div>
+        </div>
+        <div class="panel horizontal">
+          <div class="card status-card" id="card-discord-home-diff">Home channel differs: ...</div>
+          <div class="card status-card" id="card-discord-permissions">Permissions issue: ...</div>
+        </div>
+        <div class="card summary-card">
+          <h2>Recommended next step</h2>
+          <p id="discord-next-step">Loading diagnostics...</p>
+        </div>
+        <div class="card note-card" id="discord-reply-note">
+          <p>Use the button above to refresh diagnostics and see whether Discord replies are being delivered or hidden in threads.</p>
+        </div>
+        <div class="panel actions">
+          <button id="check-discord-diagnostics">Check Discord Diagnostics</button>
+          <button id="show-setup-instructions">Discord setup instructions</button>
+        </div>
+        <div class="card">
+          <h3>Manual checklist</h3>
+          <ol>
+            <li>Check the thread under the message/channel.</li>
+            <li>Check the bot DM inbox.</li>
+            <li>Check the channel where Hermes home channel is configured.</li>
+            <li>Check bot permissions: Send Messages, Send Messages in Threads, Read Message History, View Channel.</li>
+            <li>Check Message Content Intent in the Discord Developer Portal.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="startup" class="page">
+        <div class="card">
+          <h2>Startup</h2>
+          <p id="startup-status">Loading startup status...</p>
+          <button id="create-startup-draft">Create draft startup task</button>
+          <p class="note">This creates a draft script only. It does not enable anything.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span id="footer-status">Ready.</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

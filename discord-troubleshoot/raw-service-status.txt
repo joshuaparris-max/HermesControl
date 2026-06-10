@@ -1,0 +1,14 @@
+﻿ΓùÅ hermes-gateway.service - Hermes Agent Gateway - Messaging Platform Integration
+     Loaded: loaded (/home/joshu/.config/systemd/user/hermes-gateway.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-05-24 20:05:40 AEST; 4min 0s ago
+   Main PID: 230 (python)
+      Tasks: 18 (limit: 2273)
+     Memory: 386.6M (peak: 401.8M)
+        CPU: 18.622s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/hermes-gateway.service
+             Γö£ΓöÇ230 /home/joshu/.hermes/hermes-agent/venv/bin/python -m hermes_cli.main gateway run --replace
+             ΓööΓöÇ482 node /home/joshu/.hermes/hermes-agent/scripts/whatsapp-bridge/bridge.js --port 3000 --session /home/joshu/.hermes/whatsapp/session --mode self-chat
+
+May 24 20:05:40 DESKTOP-RHHL0GI systemd[203]: Started hermes-gateway.service - Hermes Agent Gateway - Messaging Platform Integration.
+May 24 20:05:56 DESKTOP-RHHL0GI python[230]: WARNING hermes_plugins.discord_platform.adapter: Opus codec not found ΓÇö voice channel playback disabled
+

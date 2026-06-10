@@ -1,0 +1,51 @@
+﻿--- ~/.hermes/logs/agent.log [since=5m] (last 50) ---
+2026-05-24 20:13:24,160 INFO hermes_plugins.discord_platform.adapter: [Discord] Disconnected
+2026-05-24 20:13:24,161 INFO gateway.run: ✓ discord disconnected (0.61s)
+2026-05-24 20:13:24,888 INFO gateway.platforms.whatsapp: [Whatsapp] Bridge exited during shutdown (code -15).
+2026-05-24 20:13:24,890 INFO gateway.platforms.whatsapp: [Whatsapp] Bridge exited during shutdown (code -15).
+2026-05-24 20:13:25,191 INFO gateway.run: ✓ whatsapp disconnected (1.03s)
+2026-05-24 20:13:25,192 INFO gateway.run: Shutdown phase: all adapters disconnected at +46.56s
+2026-05-24 20:13:25,192 INFO tools.terminal_tool: Manually cleaned up environment for task: default
+2026-05-24 20:13:25,199 INFO tools.terminal_tool: Cleaned 1 environments
+2026-05-24 20:13:25,200 INFO gateway.run: Shutdown phase: final-cleanup tool kill done at +46.57s
+2026-05-24 20:13:25,248 INFO gateway.run: Shutdown phase: SessionDB close done at +46.62s
+2026-05-24 20:13:25,265 INFO gateway.run: Gateway stopped (total teardown 46.64s)
+2026-05-24 20:13:25,266 INFO gateway.run: Cron ticker stopped
+2026-05-24 20:13:25,270 INFO gateway.memory_monitor: [MEMORY] shutdown rss=159MB gc=(1, 10, 2) threads=7 uptime=449s
+2026-05-24 20:13:25,271 INFO gateway.memory_monitor: [MEMORY] Periodic memory monitoring stopped
+2026-05-24 20:13:25,272 INFO gateway.run: Exiting with code 1 (signal-initiated shutdown without restart request) so systemd Restart=on-failure can revive the gateway.
+2026-05-24 20:13:29,513 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-05-24 20:13:29,515 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-05-24 20:13:29,516 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-05-24 20:13:29,517 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-05-24 20:13:29,518 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-05-24 20:13:29,519 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-05-24 20:13:29,520 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-05-24 20:13:29,608 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-05-24 20:13:29,609 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-05-24 20:13:29,613 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-05-24 20:13:29,614 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-05-24 20:13:29,615 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-05-24 20:13:29,617 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-05-24 20:13:29,619 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-05-24 20:13:29,622 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-05-24 20:13:29,624 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-05-24 20:13:29,628 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-05-24 20:13:30,378 INFO hermes_cli.plugins: Plugin discovery complete: 29 found, 25 enabled
+2026-05-24 20:13:33,427 INFO gateway.memory_monitor: [MEMORY] baseline rss=95MB gc=(95, 10, 2) threads=1 uptime=0s
+2026-05-24 20:13:33,429 INFO gateway.memory_monitor: [MEMORY] Periodic memory monitoring started (interval: 300s)
+2026-05-24 20:13:33,861 INFO gateway.run: Starting Hermes Gateway...
+2026-05-24 20:13:33,861 INFO gateway.run: Session storage: /home/joshu/.hermes/sessions
+2026-05-24 20:13:33,978 INFO gateway.run: Agent budget: max_iterations=90 (agent.max_turns from config.yaml, or HERMES_MAX_ITERATIONS from .env, or default 90)
+2026-05-24 20:13:33,979 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-05-24 20:13:33,995 INFO gateway.run: Previous gateway exited cleanly — skipping session suspension
+2026-05-24 20:13:33,995 INFO gateway.run: Connecting to discord...
+2026-05-24 20:13:34,321 WARNING hermes_plugins.discord_platform.adapter: Opus codec not found — voice channel playback disabled
+2026-05-24 20:13:34,609 INFO hermes_plugins.discord_platform.adapter: [Discord] Registered /skill command with 84 skill(s) via autocomplete
+2026-05-24 20:13:34,610 INFO discord.client: logging in using static token
+2026-05-24 20:13:35,991 INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 2e1e0d423b9247601bdc63837bbec207).
+2026-05-24 20:13:37,999 INFO hermes_plugins.discord_platform.adapter: [Discord] Connected as Heremessss#5877
+2026-05-24 20:13:38,003 INFO hermes_plugins.discord_platform.adapter: [Discord] Skipping Discord slash command sync: same slash-command fingerprint already synced
+2026-05-24 20:13:38,022 INFO gateway.run: ✓ discord connected
+2026-05-24 20:13:38,043 INFO gateway.run: Connecting to whatsapp...
+2026-05-24 20:13:38,064 INFO gateway.platforms.whatsapp: [Whatsapp] Bridge found at /home/joshu/.hermes/hermes-agent/scripts/whatsapp-bridge/bridge.js

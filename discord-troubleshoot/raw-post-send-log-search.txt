@@ -1,0 +1,1 @@
+﻿2026-05-24 20:10:55,292 INFO gateway.memory_monitor: [MEMORY] rss=152MB gc=(601, 10, 0) threads=7 uptime=300s

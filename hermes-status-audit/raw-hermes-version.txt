@@ -1,0 +1,6 @@
+﻿Hermes Agent v0.14.0 (2026.5.16)
+Project: /home/joshu/.hermes/hermes-agent
+Python: 3.11.15
+OpenAI SDK: 2.24.0
+Update available: 8 commits behind ΓÇö run 'hermes update'
+
